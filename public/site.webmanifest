@@ -1,0 +1,19 @@
+{
+  "name": "Nakshtra Interior",
+  "short_name": "Nakshtra",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#012a24",
+  "background_color": "#012a24",
+  "display": "standalone"
+}
